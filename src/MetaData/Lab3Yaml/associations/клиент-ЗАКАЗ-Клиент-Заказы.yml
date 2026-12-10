@@ -1,0 +1,7 @@
+startClassName: клиент
+startRole: Клиент
+startMultiplicity: 1
+endClassName: ЗАКАЗ
+endRole: Заказы
+endMultiplicity: '*'
+storage: Клиент

@@ -1,0 +1,17 @@
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+
+WORKDIR /src
+COPY Lab3/ ./Lab3/
+
+WORKDIR /src/Lab3
+
+RUN dotnet restore "Lab3.sln"
+RUN dotnet publish "Lab3.WebAPI/Lab3.WebAPI.csproj" -c Release -f net10.0 --no-restore -o /app/out
+
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+
+WORKDIR /app
+COPY --from=build /app/out ./
+
+EXPOSE 8080
+ENTRYPOINT ["dotnet", "Lab3.WebAPI.dll"]

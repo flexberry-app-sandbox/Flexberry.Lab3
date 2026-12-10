@@ -1,0 +1,1 @@
+docker-compose -p lab3-java down

@@ -1,0 +1,20 @@
+diagramType: UCD
+name: ВариантыИспользования
+primitives:
+  - type: STORMCASE.UML.ucd.Actor
+    caseName: Клиент
+    position: 164, 304
+    size: 25, 60
+    font: DejaVu Sans 9pt
+  - type: UseCase
+    caseName: Оформить заказ
+    position: 116, 435
+    size: 113, 20
+    font: DejaVu Sans 9pt
+  - type: UndirectedAssoc
+    startPrimitive: Клиент
+    endPrimitive: Оформить заказ
+    points:
+      - 180, 330
+      - 181, 442
+    font: DejaVu Sans 9pt

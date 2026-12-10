@@ -1,0 +1,22 @@
+diagramType: CAD
+name: ремонт
+primitives:
+  - type: CADClass
+    caseName: клиент
+    position: 134, 244
+    size: 169, 78
+    font: DejaVu Sans 9pt
+  - type: CADClass
+    caseName: ЗАКАЗ
+    position: 445, 249
+    size: 133, 78
+    font: DejaVu Sans 9pt
+  - type: Association
+    startPrimitive: клиент
+    endPrimitive: ЗАКАЗ
+    startRole: +Клиент
+    endRole: +Заказы
+    points:
+      - 300, 290
+      - 477, 294
+    font: DejaVu Sans 9pt
